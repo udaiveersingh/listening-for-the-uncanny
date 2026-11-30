@@ -1,0 +1,16 @@
+﻿# raw participant recordings and archives
+data/
+*.zip
+# audio
+songs_raw/
+clips/
+*.mp3
+*.wav
+# old copy of the scripts
+hti-study/
+# temporary files
+sync_test_*.csv
+__pycache__/
+*.pyc
+desktop.ini
+Thumbs.db
